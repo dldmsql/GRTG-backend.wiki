@@ -19,7 +19,7 @@
 * [예약 조회]()
 
 ### Skills
-* [Mapstruct]()
+* [Mapstruct](https://github.com/dldmsql/backend/wiki/Mapstruct)
 
 ### Test
 * [Test with MockMVC](https://github.com/dldmsql/backend/wiki/Test-with-MockMVC)
