@@ -1,16 +1,14 @@
-# TDD 테스트 코드
-
-## Settings
+## ✔️ Settings
 * JUnit 5
 * MockMVC
 
-## Project structure on a package-by package
+## 🏗️ Project structure on a package-by package
 ![image](https://user-images.githubusercontent.com/61505572/170609787-e52121fe-e887-4d48-9271-f59e3e958c1b.png)
 
 Perform unit tests on the controller.
 
-## How to start
-1. Define common features as interfaces for documentation
+## 🚀 How to start
+### 1. Define common features as interfaces for documentation
 ApiDocumentUtils.java
 ```` bash
 public interface ApiDocumentUtils {
@@ -31,7 +29,7 @@ public interface ApiDocumentUtils {
 `getDocumentRequest`는 문서화에서 request에 대해 공통으로 적용되는 것을 정의한 함수이다.
 `getDocumentResponse`는 문서화에서 response에 대해 공통으로 적용되는 것을 정의한 함수이다.
 
-2. create Test class about each Controller and set the default settings
+### 2. create Test class about each Controller and set the default settings
 PostController.java
 ```` bash
  @ExtendWith({RestDocumentationExtension.class, SpringExtension.class})
@@ -83,7 +81,7 @@ public class PostDocumentationTests {
 
 `@BeforeEach` setUp() 에서 mock 객체 초기화 및 문서화를 위한 기본 세팅을 한다.
 
-2. Let's test the API
+### 3. Let's test the API
 ```` bash
   @Test
   @DisplayName("포스트 생성")
