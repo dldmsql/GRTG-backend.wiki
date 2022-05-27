@@ -19,7 +19,7 @@
 * [예약 조회]()
 
 ### Skills
-* [Skills]()
+* [Skills](https://github.com/dldmsql/backend/wiki/Skills)
 
 ### Library
 * [Mapstruct](https://github.com/dldmsql/backend/wiki/Mapstruct)
