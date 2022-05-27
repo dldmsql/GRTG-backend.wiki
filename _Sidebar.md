@@ -1,6 +1,7 @@
 ### Project Introduce
 * [기획](https://github.com/dldmsql/backend/wiki/%EA%B8%B0%ED%9A%8D)
 * [Rule](https://github.com/dldmsql/backend/wiki/Rule)
+* [팀원구성](https://github.com/dldmsql/backend/wiki/Member)
 
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
