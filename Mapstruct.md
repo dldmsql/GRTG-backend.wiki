@@ -221,3 +221,5 @@ Post를 생성하기 위해서 mapper로 entity화 한 `createdPost`를 return �
 `save()`는 insert 쿼리만을 날리는 게 아니라, update 쿼리도 날리기 때문에 DB에 동일한 id를 갖는 post가 존재한다면 update 쿼리로 데이터를 업데이트 시킨다. 따라서 `modifyPost` 로직이 비슷하게 흘러간다.
 
 Post 와 FK로 연결된 Schedule과 PostHashtag 는 DB에 저장된 `savedPost`를 다시 `setPost()`해주고 각각의 repository에 `save()`해주어야 FK 값이 들어간다. 이 점을 주의해야 한다.!!
+
+[여기](https://dev-splin.github.io/spring/Spring-ModelMapper,MapStruct/) 참고.
