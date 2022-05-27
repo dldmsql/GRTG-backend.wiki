@@ -2,7 +2,7 @@
 * JUnit 5
 * MockMVC
 
-## 🏗️ Project structure on a package-by package
+## 🏗️ Project structure on a controller-by controller
 ![image](https://user-images.githubusercontent.com/61505572/170609787-e52121fe-e887-4d48-9271-f59e3e958c1b.png)
 
 Perform unit tests on the controller.
