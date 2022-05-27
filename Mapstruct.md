@@ -63,10 +63,12 @@ public interface PostMapper extends BasicMapper<PostDto, Post> {
 ````
 `BasicMapper` 인터페이스를 상속 받는 `PostMapper` 인터페이스를 만든다.
 이때, `@Mapper` 어노테이션을 추가해야 한다. 이는 Mapstruct가 자동으로 PostMapper를 상속받아서 PostMapperImpl를 구현해준다. 
+
 ![image](https://user-images.githubusercontent.com/61505572/170617495-feef9a6a-06fd-4e36-b23b-9961d1e36d7c.png)
+
 위의 사진처럼, Mapper 구현 후에 Build 하면 [build] > [generated] > [sources] >[annotationProcessor] > [java] > [main] > [프로젝트명.mapper] > [PostMapperImpl] 위치에 생긴다.
 
-Mapstruct에선는 `PostMapper INSTANCE = Mappers.getMapper(PostMapper.class);` 와 같은 방식으로 Mapper Bean을 만드는 것을 권장한다.
+Mapstruct에서는 `PostMapper INSTANCE = Mappers.getMapper(PostMapper.class);` 와 같은 방식으로 Mapper Bean을 만드는 것을 권장한다.
 
 `@Mapping` 어노테이션을 이용해 다양한 조건을 추가할 수 있다.
 
