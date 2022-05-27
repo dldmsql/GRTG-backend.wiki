@@ -1,6 +1,6 @@
 ### Project Introduce
 * [기획]()
-* [Rule]()
+* [Rule](https://github.com/dldmsql/backend/wiki/Rule)
 
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
