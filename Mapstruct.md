@@ -14,11 +14,12 @@ Controller, Service, Repository 등 Layer 간 데이터를 주고 받을 때나 
 * 디버깅이 쉽다.
 * Build 후, 생성된 코드를 직접 확인할 수 있다.
 
-###❔ What is Reflection
+### ❔What is Reflection
+
 객체를 통해 클래스의 정보를 분석해 내는 프로그래밍 기법이다.
 클래스 타입을 알지 못해도 컴파일된 바이트 코드를 통해 역으로 클래스의 정보를 알아내어 해당 클래스를 사용할 수 있다. 이를 통해 자바에서도 동적 바인딩을 할 수 있다.
 
-## 🚀 Set for basic settings
+## 🚀 Start to use Mapstruct
 ### 1. 의존성 추가
 Lombok 의존성 다음에 Mapstruct 의존성을 추가해야 한다.
 Lombok의 Getter, Setter, Builder 를 만들고 그 다음에 실행된 Mapstruct이 이를 이용해 코드를 생성하기 때문이다.
