@@ -5,7 +5,7 @@
 
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
-* [Class Diagram]()
+* [Class Diagram](https://github.com/dldmsql/backend/wiki/Class-Diagram)
 
 ### REST API
 * [End-Point]()
