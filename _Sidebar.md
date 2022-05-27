@@ -22,4 +22,4 @@
 * [Mapstruct]()
 
 ### Test
-* [MockMVC](https://github.com/dldmsql/backend/wiki/TDD-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C)
+* [Test with MockMVC](https://github.com/dldmsql/backend/wiki/Test-with-MockMVC)
