@@ -27,3 +27,7 @@
 
 ### Test
 * [Test with MockMVC](https://github.com/dldmsql/backend/wiki/Test-with-MockMVC)
+
+### Link
+* [Notion]()
+* [Jira]()
