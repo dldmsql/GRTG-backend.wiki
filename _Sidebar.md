@@ -3,7 +3,7 @@
 * [Rule]()
 
 ### Architecture
-* [ERD]()
+* [ERD](https://github.com/dldmsql/backend/wiki/ERD)
 * [Class Diagram]()
 
 ### REST API
