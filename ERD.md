@@ -1,4 +1,6 @@
-![image](https://user-images.githubusercontent.com/61505572/170659105-f2c67c23-36aa-47c9-a632-f35b3194a970.png)
+
+![image](https://user-images.githubusercontent.com/61505572/170851707-619f5ccb-9c35-4ecc-b06e-7ec904d656f8.png)
+
 
 ## Entity for GRTG
 
