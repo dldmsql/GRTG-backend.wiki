@@ -6,8 +6,7 @@
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
 * [Class Diagram](https://github.com/dldmsql/backend/wiki/Class-Diagram)
-* [Runtime View]()
-* [Module View]()
+* [Runtime View](https://github.com/dldmsql/backend/wiki/Runtime-View)
 
 ### 비기능
 * [보안]()
