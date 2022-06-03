@@ -4,7 +4,7 @@
 * Gradle
 
 ## Secure
-* JWT
+* [JWT](https://github.com/dldmsql/backend/wiki/Session)
 * Spring Security
 * OAuth
 
