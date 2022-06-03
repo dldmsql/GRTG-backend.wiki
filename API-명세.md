@@ -12,8 +12,8 @@
 |------|---|---|---|
 |auth|/auth/login|일반 사용자 로그인|POST|
 |auth|/auth/register|일반 사용자 회원가입|POST|
-|auth|/auth/withdrawal|사용자 탈퇴|POST|
-|auth|/auth/email/send|이메일 인증 생성|DELETE|
+|auth|/auth/withdrawal|사용자 탈퇴|DELETE|
+|auth|/auth/email/send|이메일 인증 생성|POST|
 |auth|/auth/email/check|이메일 인증 확인|POST|
 |auth|/oauth/{type}?code|간편 사용자 가입|POST|
 
