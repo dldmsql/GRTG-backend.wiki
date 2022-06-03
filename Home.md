@@ -13,7 +13,6 @@ It is constantly updating... 😊
 
 ### REST API
 * [End-Point]()
-* [DTO]()
 
 ### 데모 시나리오
 * [회원가입]()
