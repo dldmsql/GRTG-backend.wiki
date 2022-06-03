@@ -30,7 +30,7 @@
 * [Mapstruct](https://github.com/dldmsql/backend/wiki/Mapstruct)
 
 ### Test
-* [Test with MockMVC](https://github.com/dldmsql/backend/wiki/Test-with-MockMVC)
+* [Test with Mockito](https://github.com/dldmsql/backend/wiki/Test-with-Mockito)
 
 ### Link
 * [Notion]()
