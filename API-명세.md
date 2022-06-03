@@ -1,11 +1,13 @@
 ## Back-end API 명세서
 
+### USER
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |user|/user/password|사용자 비밀번호 변경|PATCH|
 |user|/user/profile|사용자 프로필 조회|GET|
 |user|/user/profile|사용자 프로필 변경|PATCH|
 
+### AUTH
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |auth|/auth/login|일반 사용자 로그인|POST|
@@ -15,11 +17,13 @@
 |auth|/auth/email/check|이메일 인증 확인|POST|
 |auth|/oauth/{type}?code|간편 사용자 가입|POST|
 
+### HASHTAG
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |hashtag|/hashtag/|해시태그 조회|GET|
 |hashtag|/hashtag/search?keyword|해시태그 검색|GET|
 
+### POST
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |post|/post/search?search=&page=&region=|포스트 검색|GET|
@@ -33,11 +37,13 @@
 |post|/post/withdrawal|특정 포스트 삭제|DELETE|
 |post|/post/email/send|찜 추가 및 삭제|GET|
 
+### S3
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |s3|/s3/image|이미지 추가|POST|
 |s3|/s3/image|이미지 삭제|DELETE|
 
+### RESERVATION
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |reservation|/reservation?isHost=true|내가 주최자인 예약 조회|GET|
@@ -49,6 +55,7 @@
 |reservation|/reservation/sms/send|문자 전송|POST|
 |reservation|/reservation/sms/check|문자 인증|POST|
 
+### REVIEW
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |review|/review|리뷰 생성|POST|
