@@ -59,5 +59,5 @@
 |Resource|Endpoint|Description|Method|
 |------|---|---|---|
 |review|/review|리뷰 생성|POST|
-|review|/review/{review-id}||리뷰 수정|PUT|
+|review|/review/{review-id}|리뷰 수정|PUT|
 |review|/review/{review-id}|리뷰 삭제|DELETE|
