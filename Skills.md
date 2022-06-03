@@ -10,7 +10,7 @@
 
 ## DB
 * MySQL
-* Redis
+* [Redis](https://github.com/dldmsql/backend/wiki/Redis-with-EmailClient)[Redis](https://github.com/dldmsql/backend/wiki/Redis-with-EmailClient)
 
 ## Test
 * JUnit5
