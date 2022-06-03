@@ -13,8 +13,7 @@
 * [성능]()
 
 ### REST API
-* [End-Point]()
-* [DTO]()
+* [End-Point](https://github.com/dldmsql/backend/wiki/API-%EB%AA%85%EC%84%B8)
 
 ### 데모 시나리오
 * [회원가입]()
