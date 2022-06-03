@@ -6,7 +6,7 @@
 ## Secure
 * [JWT](https://github.com/dldmsql/backend/wiki/Session)
 * Spring Security
-* OAuth
+* [Oauth](https://github.com/dldmsql/backend/wiki/Oauth)
 
 ## DB
 * MySQL
