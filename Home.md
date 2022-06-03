@@ -12,15 +12,7 @@ It is constantly updating... 😊
 * [Class Diagram](https://github.com/dldmsql/backend/wiki/Class-Diagram)
 
 ### REST API
-* [End-Point]()
-
-### 데모 시나리오
-* [회원가입]()
-* [로그인]()
-* [메인 페이지]()
-* [포스트 생성]()
-* [예약 생성]()
-* [예약 조회]()
+* [End-Point](https://github.com/dldmsql/backend/wiki/API명세서)
 
 ### Skills
 * [Skills](https://github.com/dldmsql/backend/wiki/Skills)
