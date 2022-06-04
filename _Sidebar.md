@@ -5,8 +5,7 @@
 
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
-* [Module View](https://github.com/dldmsql/backend/wiki/Class-Diagram)
-* [Runtime View](https://github.com/dldmsql/backend/wiki/Runtime-View)
+* [Architecture]()
 
 ### REST API
 * [End-Point](https://github.com/dldmsql/backend/wiki/API-%EB%AA%85%EC%84%B8)
