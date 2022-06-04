@@ -5,7 +5,7 @@
 
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
-* [Architecture]()
+* [Architecture](https://github.com/dldmsql/backend/wiki/Architecture)
 
 ### REST API
 * [End-Point](https://github.com/dldmsql/backend/wiki/API-%EB%AA%85%EC%84%B8)
