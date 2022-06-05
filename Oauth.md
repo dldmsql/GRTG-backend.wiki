@@ -53,3 +53,5 @@ https://kauth.kakao.com/oauth/authorize
 > Redirect가 2번이다.
  1. 카카오 서버 -> Back 서버로 authorization code를 주기 위한 redirect URI
  2. 사용자의 정보를 조회하고 Front로 다시 요청하라고 하기 위한 redirect URI
+
+[여기](https://velog.io/@jkijki12/Spring-Boot-OAuth2-JWT-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EB%A6%AC%EA%B8%B0) 참고.
