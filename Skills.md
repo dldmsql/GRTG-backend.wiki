@@ -19,9 +19,9 @@
 * JPA : JAVA에서 제공하는 entity와 DB 테이블을 매핑
 
 ## Mapper
-* Mapstruct : DTO <> Entity 변환
+* [Mapstruct](https://github.com/dldmsql/backend/wiki/Mapstruct) : DTO <> Entity 변환
 
-## Test
+## [Test]()
 * JUnit5 : JVM에서 Test Framework를 실행하기 위한 토대와 Test Engine API를 제공하여 unit 테스트를 가능하게 한다.
 * Mockito : Mock 객체를 만들고 관리하며, 검증할 수 있는 방법을 제공하는 Framework
 
