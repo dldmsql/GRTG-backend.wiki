@@ -1,7 +1,6 @@
 ### Project Introduce
 * [기획](https://github.com/dldmsql/backend/wiki/%EA%B8%B0%ED%9A%8D)
 * [Rule](https://github.com/dldmsql/backend/wiki/Rule)
-* [팀원구성](https://github.com/dldmsql/backend/wiki/Member)
 
 ### Architecture
 * [ERD](https://github.com/dldmsql/backend/wiki/ERD)
@@ -20,5 +19,5 @@
 * [Test with Mockito](https://github.com/dldmsql/backend/wiki/Test-with-Mockito)
 
 ### Link
-* [Notion]()
-* [Jira]()
+* [Notion](https://www.notion.so/3454c9599e5e4dfd9ea3fae986a60834)
+* [Jira](https://babiyak.atlassian.net/jira/software/c/projects/GRTG/boards/1/roadmap)
